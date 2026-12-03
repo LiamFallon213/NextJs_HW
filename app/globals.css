@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f7f7f8;
+  color: #1d1d1f;
+  line-height: 1.5;
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+  background: #1d1d1f;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+.main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+a {
+  color: #0b5cad;
+}
+
+/* Counter */
+.counter {
+  display: inline-block;
+  margin: 0 1.5rem 1.5rem 0;
+  padding: 1.25rem 1.5rem;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  min-width: 220px;
+}
+
+.counter h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.counter .count {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0.25rem 0 0.75rem;
+}
+
+button {
+  font: inherit;
+  padding: 0.4rem 0.9rem;
+  margin-right: 0.5rem;
+  border: 1px solid #0b5cad;
+  background: #0b5cad;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #fff;
+  color: #0b5cad;
+}
+
+/* Store */
+.search {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid #e3e3e3;
+  vertical-align: middle;
+}
+
+th {
+  background: #efefef;
+}
+
+td img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.price {
+  white-space: nowrap;
+}
