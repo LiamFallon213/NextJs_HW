@@ -5,7 +5,8 @@ type SearchBarProps = {
   onFilterTextChange: (text: string) => void;
 };
 
-
+// A "controlled" input: the parent owns the text (filterText) and
+// SearchBar reports every keystroke back up through onFilterTextChange.
 export default function SearchBar({ filterText, onFilterTextChange }: SearchBarProps) {
   return (
     <input

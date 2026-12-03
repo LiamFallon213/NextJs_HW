@@ -7,13 +7,14 @@ type ProductTableProps = {
   filterText: string;
 };
 
-
+// Shows only the products whose title contains filterText (case-insensitive).
 export default function ProductTable({ products, filterText }: ProductTableProps) {
   const search = filterText.toLowerCase();
 
   const rows = products
     .filter((product) => product.title.toLowerCase().includes(search))
     .map((product) => (
+      // React needs a unique `key` on each item in a list
       <tr key={product.id}>
         <td>
           <img src={product.image} alt={product.title} />
