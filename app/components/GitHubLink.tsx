@@ -11,8 +11,8 @@ export default function GitHubLink() {
       </a>
       . For my final project I&apos;d like to cover{" "}
       {/* TODO: rewrite this in your own words */}
-      <strong>[YOUR WEB TOPIC]</strong>. I plan to showcase it by{" "}
-      <strong>[HOW YOUR PROJECT WILL DEMONSTRATE IT]</strong>.
+      API interactions and backend logic. I plan to showcase it by{" "}
+      Making an Akinator style card guesser for Magic the gathering.
     </p>
   );
 }
